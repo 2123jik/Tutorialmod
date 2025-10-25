@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "package": "net.kaupenjoe.tutorialmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "net.kaupenjoe.tutorialmod.mixin.MixinPlugin",
+  "mixins": [
+    "BundleItemMixin",
+    "ChestBlockEntityMixin",
+    "ComponentItemHandlerMixin",
+    "ContainerMixin",
+    "DataComponentsMixin",
+    "ItemStackHandlerMixin",
+    "ItemStackMixin",
+    "JEIIngredientGridMixin",
+    "JEIRecipeSlotMixin",
+    "LootTableMixin"
+  ],
+  "client": [
+    "AbstractContainerScreenMixin",
+    "AbstractDebugChartMixin",
+    "ChestRendererMixin",
+    "GuiGraphicsMixin",
+
+    "TpsDebugChartMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}
